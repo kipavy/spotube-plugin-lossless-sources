@@ -1,12 +1,7 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-11-29T08:45:52Z",
-  "sources": [
-    {
-      "type": "monochrome",
-      "base": "https://tracks.monochrome.st"
-    }
-  ],
+  "updated": "2026-11-29T17:50:29Z",
+  "sources": [],
   "candidates": [
     {
       "type": "monochrome",
@@ -103,9 +98,9 @@
   ],
   "status": {
     "monochrome https://tracks.monochrome.st": {
-      "search": "ok",
-      "stream": "ok flac",
-      "playable": true
+      "search": "522 Cloudflare could not establish a TCP connection to the origin server. The TCP handshake timed out, which may indicate the origin is overloaded, firewalling Cloudflare, or unreachable at the network level.",
+      "stream": null,
+      "playable": false
     },
     "hifi-api https://hifi-api-w9y8.onrender.com": {
       "search": "503 All accounts are inactive, rate-limited, or have expired tokens",
@@ -113,8 +108,8 @@
       "playable": false
     },
     "hifi-api https://hifi-api-bffw.onrender.com": {
-      "search": "ok",
-      "stream": "403 Upstream API error",
+      "search": "429 Upstream API error",
+      "stream": null,
       "playable": false
     },
     "hifi-api https://api.monochrome.tf": {
@@ -218,6 +213,6 @@
       "playable": false
     }
   },
-  "playable_count": 1,
-  "announced_recovery": true
+  "playable_count": 0,
+  "announced_recovery": false
 }
