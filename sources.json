@@ -1,7 +1,12 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-11-28T18:56:43Z",
-  "sources": [],
+  "updated": "2026-11-29T00:37:14Z",
+  "sources": [
+    {
+      "type": "monochrome",
+      "base": "https://tracks.monochrome.st"
+    }
+  ],
   "candidates": [
     {
       "type": "monochrome",
@@ -99,8 +104,8 @@
   "status": {
     "monochrome https://tracks.monochrome.st": {
       "search": "ok",
-      "stream": "429 not flac (b'{ \"e')",
-      "playable": false
+      "stream": "ok flac",
+      "playable": true
     },
     "hifi-api https://hifi-api-w9y8.onrender.com": {
       "search": "503 All accounts are inactive, rate-limited, or have expired tokens",
@@ -108,8 +113,8 @@
       "playable": false
     },
     "hifi-api https://hifi-api-bffw.onrender.com": {
-      "search": "429 Upstream API error",
-      "stream": null,
+      "search": "ok",
+      "stream": "403 Upstream API error",
       "playable": false
     },
     "hifi-api https://api.monochrome.tf": {
@@ -118,8 +123,8 @@
       "playable": false
     },
     "hifi-api https://monochrome-api.samidy.com": {
-      "search": "429 Upstream API error",
-      "stream": null,
+      "search": "ok",
+      "stream": "403 Upstream API error",
       "playable": false
     },
     "hifi-api https://tidal.kinoplus.online": {
@@ -213,6 +218,6 @@
       "playable": false
     }
   },
-  "playable_count": 0,
+  "playable_count": 1,
   "announced_recovery": false
 }
