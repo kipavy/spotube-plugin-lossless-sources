@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-11-30T00:13:40Z",
+  "updated": "2026-11-30T08:24:20Z",
   "sources": [],
   "candidates": [
     {
@@ -118,8 +118,8 @@
       "playable": false
     },
     "hifi-api https://monochrome-api.samidy.com": {
-      "search": "ok",
-      "stream": "403 Upstream API error",
+      "search": "429 Upstream API error",
+      "stream": null,
       "playable": false
     },
     "hifi-api https://tidal.kinoplus.online": {
@@ -208,7 +208,7 @@
       "playable": false
     },
     "hifi-api https://madeinheaven.032416.xyz": {
-      "search": "530 The host is configured as a Cloudflare Tunnel, but Cloudflare is currently unable to reach it.",
+      "search": "403 {\"error\":\"This Allstarr endpoint only exposes music-related",
       "stream": null,
       "playable": false
     }
