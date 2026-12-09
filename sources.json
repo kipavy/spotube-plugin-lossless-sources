@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-12-08T20:25:01Z",
+  "updated": "2026-12-09T05:43:39Z",
   "sources": [],
   "candidates": [
     {
@@ -94,6 +94,10 @@
     {
       "type": "hifi-api",
       "base": "https://madeinheaven.032416.xyz"
+    },
+    {
+      "type": "monochrome",
+      "base": "https://search-api.monochrome.st/default"
     }
   ],
   "status": {
@@ -108,8 +112,8 @@
       "playable": false
     },
     "hifi-api https://hifi-api-bffw.onrender.com": {
-      "search": "429 Upstream API error",
-      "stream": null,
+      "search": "ok",
+      "stream": "403 Upstream API error",
       "playable": false
     },
     "hifi-api https://api.monochrome.tf": {
@@ -183,7 +187,7 @@
       "playable": false
     },
     "hifi-api https://api.studentsneed.help": {
-      "search": "200 <!-- 82505621200 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>",
+      "search": "200 <!-- 409001188284 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head",
       "stream": null,
       "playable": false
     },
@@ -210,6 +214,11 @@
     "hifi-api https://madeinheaven.032416.xyz": {
       "search": "403 {\"error\":\"This Allstarr endpoint only exposes music-related",
       "stream": null,
+      "playable": false
+    },
+    "monochrome https://search-api.monochrome.st/default": {
+      "search": "ok",
+      "stream": "401 not flac (b'{\"er')",
       "playable": false
     }
   },
