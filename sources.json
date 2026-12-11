@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-12-10T09:35:16Z",
+  "updated": "2026-12-11T03:25:34Z",
   "sources": [],
   "candidates": [
     {
@@ -191,7 +191,7 @@
       "playable": false
     },
     "hifi-api https://api.studentsneed.help": {
-      "search": "200 <!-- 669131497220 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head",
+      "search": "200 <!-- 150582767146 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head",
       "stream": null,
       "playable": false
     },
