@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-12-12T11:03:58Z",
+  "updated": "2026-12-13T02:52:41Z",
   "sources": [],
   "candidates": [
     {
@@ -106,8 +106,8 @@
   ],
   "status": {
     "monochrome https://tracks.monochrome.st": {
-      "search": "200 {\"artists\":[],\"playlists\":[],\"releases\":[],\"topResults\":[],\"",
-      "stream": null,
+      "search": "ok",
+      "stream": "401 not flac (b'{\"er')",
       "playable": false
     },
     "hifi-api https://hifi-api-w9y8.onrender.com": {
@@ -116,8 +116,8 @@
       "playable": false
     },
     "hifi-api https://hifi-api-bffw.onrender.com": {
-      "search": "429 Upstream API error",
-      "stream": null,
+      "search": "ok",
+      "stream": "403 Upstream API error",
       "playable": false
     },
     "hifi-api https://api.monochrome.tf": {
@@ -191,7 +191,7 @@
       "playable": false
     },
     "hifi-api https://api.studentsneed.help": {
-      "search": "200 <!-- 248650800875 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head",
+      "search": "200 <!-- 886712254804 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head",
       "stream": null,
       "playable": false
     },
@@ -221,13 +221,13 @@
       "playable": false
     },
     "monochrome https://search-api.monochrome.st/default": {
-      "search": "200 {\"artists\":[],\"playlists\":[],\"releases\":[],\"topResults\":[],\"",
-      "stream": null,
+      "search": "ok",
+      "stream": "401 not flac (b'{\"er')",
       "playable": false
     },
     "monochrome https://apiv2.monochrome.st/default": {
-      "search": "200 {\"artists\":[],\"playlists\":[],\"releases\":[],\"topResults\":[],\"",
-      "stream": null,
+      "search": "ok",
+      "stream": "401 not flac (b'{\"er')",
       "playable": false
     }
   },
