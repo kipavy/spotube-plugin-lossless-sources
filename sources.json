@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-12-14T07:51:58Z",
+  "updated": "2026-12-15T05:04:49Z",
   "sources": [],
   "candidates": [
     {
@@ -116,8 +116,8 @@
       "playable": false
     },
     "hifi-api https://hifi-api-bffw.onrender.com": {
-      "search": "429 Upstream API error",
-      "stream": null,
+      "search": "ok",
+      "stream": "403 Upstream API error",
       "playable": false
     },
     "hifi-api https://api.monochrome.tf": {
@@ -191,7 +191,7 @@
       "playable": false
     },
     "hifi-api https://api.studentsneed.help": {
-      "search": "200 <!-- 517985817263 -->\n<!DOCTYPE html>\n<html lang=\"en\">\n<head",
+      "search": "200 <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//E",
       "stream": null,
       "playable": false
     },
