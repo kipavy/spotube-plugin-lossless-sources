@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-12-20T00:56:09Z",
+  "updated": "2026-12-20T06:17:57Z",
   "sources": [],
   "candidates": [
     {
@@ -126,8 +126,8 @@
       "playable": false
     },
     "hifi-api https://monochrome-api.samidy.com": {
-      "search": "ok",
-      "stream": "403 Upstream API error",
+      "search": "429 Upstream API error",
+      "stream": null,
       "playable": false
     },
     "hifi-api https://tidal.kinoplus.online": {
