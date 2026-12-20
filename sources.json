@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2026-12-20T06:17:57Z",
+  "updated": "2026-12-20T13:18:09Z",
   "sources": [],
   "candidates": [
     {
@@ -111,13 +111,13 @@
       "playable": false
     },
     "hifi-api https://hifi-api-w9y8.onrender.com": {
-      "search": "ok",
-      "stream": "503 All accounts are inactive, rate-limited, or have expired tokens",
+      "search": "503 All accounts are inactive, rate-limited, or have expired tokens",
+      "stream": null,
       "playable": false
     },
     "hifi-api https://hifi-api-bffw.onrender.com": {
-      "search": "ok",
-      "stream": "403 Upstream API error",
+      "search": "429 Upstream API error",
+      "stream": null,
       "playable": false
     },
     "hifi-api https://api.monochrome.tf": {
@@ -191,7 +191,7 @@
       "playable": false
     },
     "hifi-api https://api.studentsneed.help": {
-      "search": "403 <html><body><h1>403 Forbidden</h1>\nRequest forbidden by admi",
+      "search": "-1 URLError: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv",
       "stream": null,
       "playable": false
     },
