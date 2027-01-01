@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/probe-sources.yml. `sources` holds only entries that served real audio at the last probe, in preference order, and the plugin reads it at startup. Add hosts to probe under `candidates`; never hand-edit `sources` or `status`.",
-  "updated": "2027-01-01T08:17:16Z",
+  "updated": "2027-01-01T17:23:05Z",
   "sources": [],
   "candidates": [
     {
@@ -106,8 +106,8 @@
   ],
   "status": {
     "monochrome https://tracks.monochrome.st": {
-      "search": "ok",
-      "stream": "401 not flac (b'{\"er')",
+      "search": "410",
+      "stream": null,
       "playable": false
     },
     "hifi-api https://hifi-api-w9y8.onrender.com": {
@@ -221,13 +221,13 @@
       "playable": false
     },
     "monochrome https://search-api.monochrome.st/default": {
-      "search": "ok",
-      "stream": "401 not flac (b'{\"er')",
+      "search": "410",
+      "stream": null,
       "playable": false
     },
     "monochrome https://apiv2.monochrome.st/default": {
-      "search": "ok",
-      "stream": "401 not flac (b'{\"er')",
+      "search": "410",
+      "stream": null,
       "playable": false
     }
   },
